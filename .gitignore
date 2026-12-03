@@ -1,0 +1,11 @@
+# Other rivers from the FlowDB dataset (not used, 590 MB) - download from Kaggle if needed
+data/flowdb/
+data/flowdb_2/flowdb_2/*
+!data/flowdb_2/flowdb_2/01646500_1987-01-01_2024-03-01.csv
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Word lock files
+~$*
